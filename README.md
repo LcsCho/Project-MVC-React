@@ -5,9 +5,6 @@
 ## ⚙️ 개발 환경
 - React, JavaScript
 
-## 🧑‍💻 내가 맡은 부분
-- (예: 영화 목록·검색 화면)
-
 ## ▶️ 실행
 ```bash
 cd final
